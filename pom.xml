@@ -9,10 +9,17 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
+<<<<<<< HEAD
 	<artifactId>studentservice</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>studentservice</name>
 	<description>Demo project for Spring Boot student service</description>
+=======
+	<artifactId>addressservice</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<name>addressservice</name>
+	<description>Demo project for Spring Boot</description>
+>>>>>>> 66d6467a7d610190d6348157f48604ffcb104974
 	<url/>
 	<licenses>
 		<license/>
@@ -65,12 +72,16 @@
 			<artifactId>spring-boot-starter-webmvc-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+<<<<<<< HEAD
 		
+=======
+>>>>>>> 66d6467a7d610190d6348157f48604ffcb104974
 		<dependency>
 		    <groupId> org.springdoc</groupId>
 		    <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
 		    <version>2.5.0</version>
 		</dependency>
+<<<<<<< HEAD
 		
 		<dependency>
             <groupId>org.modelmapper</groupId>
@@ -78,6 +89,8 @@
             <version>3.2.1</version>
 </dependency>
 
+=======
+>>>>>>> 66d6467a7d610190d6348157f48604ffcb104974
 	</dependencies>
 
 	<build>
